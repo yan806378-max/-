@@ -1,0 +1,6 @@
+{
+  "name": "王曉梅個人介紹網站",
+  "description": "自由繪本作家、兒童戲劇教育與健康心理諮詢師、TAIWAN TEAM 戶外美學推動者王曉梅的個人專業介紹與作品集網站。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
